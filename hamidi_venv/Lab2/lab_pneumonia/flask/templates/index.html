@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pneumonia Classification</title>
+    <style>
+        body {
+            background-image: url('/static/bg5.png');
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+        .box {
+            margin-top: 60px;
+            padding: 25px;
+            background: rgba(0, 0, 0, 0.6);
+            display: inline-block;
+            border-radius: 12px;
+        }
+        img {
+            max-width: 400px;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+        input[type=file] {
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Pneumonia Classification</h1>
+        <h3>Upload a chest X-ray image</h3>
+
+        <form action="/" method="POST" enctype="multipart/form-data">
+            <input type="file" name="image" accept="image/png, image/jpeg">
+            <br>
+            <button type="submit">Classify</button>
+        </form>
+
+        {% if image_path %}
+            <img src="{{ image_path }}">
+        {% endif %}
+
+        {% if result %}
+            <h2>Prediction: {{ result }}</h2>
+            <h3>Score: {{ score }}%</h3>
+        {% endif %}
+
+        {% if error %}
+            <p style="color: red;">{{ error }}</p>
+        {% endif %}
+    </div>
+</body>
+</html>

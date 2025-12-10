@@ -1,1 +1,5 @@
-hamidi_venv/
+hamidi_venv/Lib/
+hamidi_venv/Scripts/
+hamidi_venv/Include/
+hamidi_venv/share/
+hamidi_venv/etc/

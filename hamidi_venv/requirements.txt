@@ -1,0 +1,81 @@
+# Core scientific libraries
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+
+# Deep Learning
+tensorflow
+keras
+tensorflow-addons
+
+# PyTorch (CPU version to avoid GPU issues)
+torch
+torchvision
+torchaudio
+
+# NLP / LLM
+transformers
+sentencepiece
+datasets
+accelerate
+
+# Computer Vision & Utilities
+opencv-python
+pillow
+joblib
+scikit-image
+ultralytics  # YOLOv8
+
+# Web / API frameworks
+flask
+fastapi
+uvicorn[standard]
+
+# Web apps / Dashboards
+streamlit
+
+# General utilities
+python-dotenv
+pydantic
+requests
+beautifulsoup4
+
+# Notebooks / Visualization
+jupyter
+notebook
+jupyterlab
+nbformat
+plotly
+
+# Stock Prediction
+yfinance
+
+# Ollama
+Ollama
+# ollama pull llama3.2       # 3B parameter model (≈2 GB)
+# ollama serve
+
+# LangChain Core
+langchain>=0.1.0
+
+# LangChain Community Modules (PDF, DOCX, web, etc.)
+langchain-community
+
+
+# OpenAI API
+openai
+
+# Embeddings & Vector Stores
+faiss-cpu          # local vector database
+chromadb           # alternative vector DB
+sentence-transformers
+
+# Document processing
+pypdf              # for PDF loading
+python-docx        # for DOCX loading
+
+# Optional: web scraping / utilities
+beautifulsoup4
+requests
